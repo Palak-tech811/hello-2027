@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello, 2027! ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>✦ Hello, 2027!</h2>
+        <a href="#resolutions">My Goals</a>
+    </nav>
+
+    <header class="hero">
+        <div class="sparkle">✧ ✦ ✧</div>
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+        <h1>Hello,<br><span>2027!</span></h1>
+        <p class="subtitle">365 new chances. 365 new beginnings.</p>
+
+        <div class="countdown">
+            <div><strong id="days">00</strong><small>Days</small></div>
+            <div><strong id="hours">00</strong><small>Hours</small></div>
+            <div><strong id="minutes">00</strong><small>Minutes</small></div>
+            <div><strong id="seconds">00</strong><small>Seconds</small></div>
+        </div>
+
+        <a href="#resolutions" class="main-btn">Start my journey ↓</a>
+    </header>
+
+    <main>
+        <section id="resolutions" class="section">
+            <p class="eyebrow">NEW YEAR, NEW DREAMS</p>
+            <h2>My 2027 Resolutions ✨</h2>
+            <p class="section-subtitle">Little steps can lead to big changes.</p>
+
+            <div class="goal-input">
+                <input type="text" id="goalInput"
+                    placeholder="What's one thing you want to achieve?">
+                <button id="addGoal">+ Add goal</button>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-info">
+                    <span>My progress</span>
+                    <strong id="progressText">0% completed</strong>
+                </div>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <div id="goalList" class="goal-list"></div>
+        </section>
+
+        <section class="letter-section">
+            <p class="eyebrow">A LITTLE NOTE TO MY FUTURE SELF</p>
+            <h2>Dear Future Me 💌</h2>
+            <p>What do you want to tell the person you'll become?</p>
+
+            <textarea id="futureLetter"
+                placeholder="Dear future me, I hope you are proud of how far you've come..."></textarea>
+
+            <button id="saveLetter" class="main-btn">Save my letter ♡</button>
+            <p id="saveMessage"></p>
+        </section>
+
+        <section class="vision-section">
+            <p class="eyebrow">DREAM IT. PLAN IT. LIVE IT.</p>
+            <h2>My 2027 Vision Board 🌙</h2>
+            <div class="vision-grid">
+                <div>📚 <h3>Learn</h3><p>Discover something new.</p></div>
+                <div>✈️ <h3>Explore</h3><p>Visit new places.</p></div>
+                <div>💗 <h3>Grow</h3><p>Become a better me.</p></div>
+                <div>🎯 <h3>Achieve</h3><p>Make my dreams happen.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Made with ♡ for a beautiful 2027.
+        <p>New year. New memories. New beginnings.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
