@@ -1,5 +1,3 @@
-
-// Countdown to 1 January 2027
 const newYear = new Date(2027, 0, 1, 0, 0, 0);
 
 function updateCountdown() {
@@ -28,8 +26,6 @@ function updateCountdown() {
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
-
-// Resolution tracker
 let goals = JSON.parse(localStorage.getItem("my2027Goals")) || [];
 
 const goalInput = document.getElementById("goalInput");
@@ -112,8 +108,6 @@ goalInput.addEventListener("keydown", event => {
 
 renderGoals();
 
-
-// Future-self letter
 const letter = document.getElementById("futureLetter");
 
 letter.value = localStorage.getItem("futureSelfLetter") || "";
